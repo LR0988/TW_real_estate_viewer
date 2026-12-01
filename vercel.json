@@ -6,7 +6,7 @@
   "installCommand": "",
   "cleanUrls": true,
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://stand-evaluating-reality-distinguished.trycloudflare.com/api/:path*" },
+    { "source": "/api/:path*", "destination": "https://vocal-contributor-server-assumption.trycloudflare.com/api/:path*" },
     { "source": "/static/:path*", "destination": "/:path*" }
   ],
   "headers": [

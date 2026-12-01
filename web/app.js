@@ -44,7 +44,7 @@ const SUPABASE_CONFIG = {
   anonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InB3dmhtc3NseXp3bWN1ZXF3bGpiIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTEyMTE0OTMsImV4cCI6MjEwNjc4NzQ5M30.uk5Swq9XNwAzT-8ZWsEwerNkfyDQhOTRGxcfB4BgypE'
 };
 
-const DEFAULT_DESKTOP_TUNNEL = 'https://stand-evaluating-reality-distinguished.trycloudflare.com';
+const DEFAULT_DESKTOP_TUNNEL = 'https://vocal-contributor-server-assumption.trycloudflare.com';
 
 // API Fetch Helper targeting Desktop Backend with automatic tunnel fallback
 async function apiFetch(path, options = {}) {
